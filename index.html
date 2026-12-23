@@ -4,65 +4,104 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Roblox Login — ZERO Prank</title>
+
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;min-height:100vh;background:#f2f4f5;color:#191b1f;
- font-family:Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center;
- padding:20px
+ font-family:Arial,Helvetica,sans-serif;
+ display:flex;align-items:center;justify-content:center;padding:20px
 }
 .card{
- width:100%;max-width:390px;background:#fff;border-radius:12px;padding:30px 28px 26px;
+ width:100%;max-width:390px;background:#fff;border-radius:12px;
+ padding:30px 28px 26px;
  box-shadow:0 8px 30px rgba(0,0,0,.09);text-align:center
 }
 .logo{display:flex;justify-content:center;align-items:center;margin-bottom:22px}
 .logo svg{width:42px;height:42px}
 h1{font-size:24px;margin:0 0 25px;font-weight:700}
 input{
- display:block;width:100%;padding:14px 13px;margin:12px 0;border:1px solid #c7c9cc;
- border-radius:8px;font-size:15px;background:#fff;outline:none
+ display:block;width:100%;padding:14px 13px;margin:12px 0;
+ border:1px solid #c7c9cc;border-radius:8px;font-size:15px;
+ background:#fff;outline:none
 }
 input:focus{border-color:#777}
 button{
- width:100%;padding:14px;border:0;border-radius:8px;background:#191b1f;color:white;
- font-size:16px;font-weight:bold;margin-top:12px;cursor:pointer
+ width:100%;padding:14px;border:0;border-radius:8px;
+ background:#191b1f;color:white;font-size:16px;
+ font-weight:bold;margin-top:12px;cursor:pointer
 }
 button:hover{background:#33363b}
-.forgot{display:block;color:#191b1f;text-decoration:underline;font-size:14px;margin-top:18px}
+.forgot{
+ display:block;color:#191b1f;text-decoration:underline;
+ font-size:14px;margin-top:18px
+}
 .divider{height:1px;background:#e5e5e5;margin:24px 0}
 .signup{font-size:14px;color:#555}
 .signup strong{color:#191b1f}
 .footer{font-size:11px;color:#8a8d91;margin-top:24px;line-height:1.6}
-#reveal{display:none;margin-top:22px;padding:16px;border-radius:8px;background:#e8fff0;color:#087b39;font-weight:bold;line-height:1.5}
+#reveal{
+ display:none;margin-top:22px;padding:16px;border-radius:8px;
+ background:#e8fff0;color:#087b39;font-weight:bold;line-height:1.5
+}
 </style>
 </head>
+
 <body>
 <main class="card">
- <div class="logo">
-  <svg viewBox="0 0 100 100">
-   <g transform="rotate(18 50 50)">
-    <rect x="12" y="12" width="76" height="76" rx="3" fill="#191b1f"/>
-    <rect x="38" y="38" width="24" height="24" fill="#fff"/>
-   </g>
-  </svg>
- </div>
- <h1>Log in to Roblox</h1>
- <form onsubmit="event.preventDefault();showPrank();">
-  <input id="email" type="text" placeholder="Email or Username" autocomplete="off">
-  <input id="pass" type="password" placeholder="Password" autocomplete="off">
-  <button type="submit">Log In</button>
- </form>
- <a class="forgot" href="#" onclick="event.preventDefault();showPrank();">Forgot Password or Username?</a>
- <div class="divider"></div>
- <div class="signup">Don't have an account? <strong>Sign Up</strong></div>
- <div id="reveal">😂 مقلب ZERO! هاي صفحة تجريبية، لا تدخل كلمة مرورك الحقيقية.</div>
- <div class="footer">ZERO prank demo • لا يتم إرسال أو حفظ أي بيانات<br>هذه صفحة مزحة غير رسمية وليست موقع Roblox الحقيقي.</div>
+
+<div class="logo">
+<svg viewBox="0 0 100 100">
+<g transform="rotate(18 50 50)">
+<rect x="12" y="12" width="76" height="76" rx="3" fill="#191b1f"/>
+<rect x="38" y="38" width="24" height="24" fill="#fff"/>
+</g>
+</svg>
+</div>
+
+<h1>Roblox Login</h1>
+
+<form onsubmit="event.preventDefault();showPrank();">
+
+<input type="email" placeholder="Email" autocomplete="off" required>
+
+<input type="password" placeholder="Password (demo only)" autocomplete="off" required>
+
+<button type="submit">Log In</button>
+
+</form>
+
+<a class="forgot" href="#" onclick="event.preventDefault();showPrank();">
+Forgot Password or Username?
+</a>
+
+<div class="divider"></div>
+
+<div class="signup">
+Don't have an account? <strong>Sign Up</strong>
+</div>
+
+<div id="reveal">
+😂 انمسكت يا أسطورة!
+<br>
+هذا مقلب ZERO فقط.
+<br>
+لم يتم إرسال أو حفظ أي بيانات.
+</div>
+
+<div class="footer">
+ZERO prank demo
+<br>
+هذه صفحة تجريبية غير رسمية وليست موقع Roblox الحقيقي.
+<br>
+لا يتم جمع أو تخزين أي بيانات.
+</div>
+
 </main>
+
 <script>
 function showPrank(){
- document.getElementById('email').value='';
- document.getElementById('pass').value='';
- document.getElementById('reveal').style.display='block';
+document.getElementById('reveal').style.display='block';
 }
 </script>
 </body>
