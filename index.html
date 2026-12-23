@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZERO | Phishing Lab</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;background:#101827;color:white;
+  font-family:Arial,sans-serif;text-align:center;
+  padding:35px 15px
+}
+main{
+  max-width:650px;margin:50px auto;padding:30px;
+  background:#1e293b;border-radius:18px
+}
+h1{color:#38bdf8}
+p{line-height:1.8;color:#cbd5e1}
+button{
+  background:#0284c7;color:white;border:0;
+  padding:13px 25px;border-radius:9px;
+  cursor:pointer;font-size:17px;margin:10px
+}
+#lesson{display:none}
+.warning{color:#fbbf24}
+</style>
+</head>
+<body>
+<main>
+  <h1>ZERO | Phishing Lab</h1>
+  <p>مختبر تدريبي للتوعية بالتصيّد الإلكتروني</p>
+  <p class="warning">محاكاة تعليمية فقط — لا تدخل أي بيانات حقيقية.</p>
+  <button onclick="startLab()">ابدأ التدريب</button>
+
+  <section id="lesson">
+    <h2>اختبار اكتشاف التصيّد</h2>
+    <p>وصلتك رسالة تطلب كلمة مرور حسابك عبر رابط غريب. ماذا تفعل؟</p>
+    <button onclick="answer(false)">أضغط الرابط فوراً</button>
+    <button onclick="answer(true)">أتحقق من المرسل والرابط</button>
+    <h3 id="result"></h3>
+  </section>
+</main>
+
+<script>
+function startLab(){
+ document.getElementById("lesson").style.display="block";
+}
+function answer(correct){
+ document.getElementById("result").textContent =
+ correct ? "ممتاز! إجابة صحيحة 🎉" :
+ "انتبه! لا تضغط الروابط المشبوهة.";
+}
+</script>
+</body>
+</html>
